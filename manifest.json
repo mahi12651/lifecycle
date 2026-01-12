@@ -1,0 +1,19 @@
+
+{
+  "name": "Chronos Life Tracker",
+  "short_name": "Chronos",
+  "description": "Real-time life progress dashboard.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3563/3563395.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

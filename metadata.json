@@ -1,0 +1,5 @@
+{
+  "name": "Chronos: Life Progress Visualizer",
+  "description": "A high-performance PWA that visualizes your life's progress in years, months, weeks, days, and seconds with real-time updates and AI insights.",
+  "requestFramePermissions": []
+}
